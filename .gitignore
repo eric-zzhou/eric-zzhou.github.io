@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python (utils/)
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets and local settings
+.env
+.claude/settings.local.json
+
+# Asset folders from browser "Save page as"
+*_files/
